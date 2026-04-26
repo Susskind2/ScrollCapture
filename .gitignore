@@ -1,0 +1,30 @@
+# Build outputs
+bin/
+obj/
+publish/
+installer/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# IDE files
+.vs/
+.vscode/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local test artifacts
+tmp_pdf_test/
+
+# Legacy local exporter dependencies
+ScrollCapturePdfTool.App/tools/
